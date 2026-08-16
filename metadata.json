@@ -1,0 +1,6 @@
+{
+  "name": "Veritas Reviews",
+  "description": "Next-generation review aggregation and cultural intelligence platform with transparent, statistically rigorous scoring, Bayesian modeling, critic analysis, and anomaly detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
